@@ -101,4 +101,4 @@ example.patch.yml    # patch example for manual installs
 
 ## License
 
-MIT
+Original contributions by KeS1Ke in this fork use [MIT-NC](LICENSE) (strict). Commercial use, including internal business use by for-profit organizations, requires prior written permission. Upstream code remains under MIT.

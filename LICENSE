@@ -1,3 +1,34 @@
+MIT Non-Commercial License (MIT-NC, strict)
+SPDX-License-Identifier: LicenseRef-MIT-NC
+
+Copyright (c) 2026 KeS1Ke
+
+Only original contributions by KeS1Ke in this fork are covered.
+Third-party and upstream material remains under its respective terms.
+This license does not revoke permissions already granted for earlier copies.
+
+Permission is granted free of charge to use, copy, modify, merge, publish,
+distribute and sublicense the covered software and documentation, including
+modified versions, solely for non-commercial purposes, subject to these terms:
+
+1. Include this license and the copyright notice in all copies or substantial
+   portions. Any sublicense must preserve these conditions for the covered work.
+2. Commercial use of any part requires prior written permission from KeS1Ke.
+   Commercial use includes any use directed toward commercial advantage or
+   monetary compensation, sale, paid distribution, integration into commercial
+   products or services, and internal business use by or on behalf of a
+   for-profit organization, even when no fee is charged.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Upstream material only
+----------------------
 MIT License
 
 Copyright (c) 2026 dsh-conversation-navigator contributors

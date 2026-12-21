@@ -97,4 +97,4 @@ example.patch.yml    # 手动安装时的补丁示例
 
 ## License
 
-MIT
+本分支中 KeS1Ke 的原创改动采用 [MIT-NC](LICENSE) 严格版。商用须事先取得书面许可，包括营利性组织的内部业务使用。上游代码仍按 MIT 授权。

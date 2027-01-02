@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 210" width="960" height="210" role="img">
+  <title>Example search for an earlier export decision</title>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#172949"/><stop offset="1" stop-color="#121729"/></linearGradient></defs>
+  <rect width="960" height="210" rx="20" fill="url(#bg)"/>
+  <g font-family="Segoe UI,Microsoft YaHei,sans-serif">
+    <g transform="translate(18 18)">
+      <rect width="304" height="174" rx="13" fill="#101c30" stroke="#344260"/>
+      <path d="M16 16l8 8M19 11a8 8 0 1 1-16 0 8 8 0 0 1 16 0Z" transform="translate(20 21)" stroke="#94c1ff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="58" y="42" font-size="19" font-weight="600" fill="#94c1ff">Search</text>
+      <text x="20" y="91" font-size="22" font-weight="600" fill="#f3f7ff">“Export format”</text>
+      <text x="20" y="131" font-size="17" fill="#c0cee2">Match prompts and replies</text>
+    </g>
+    <g transform="translate(328 18)">
+      <rect width="304" height="174" rx="13" fill="#101c30" stroke="#344260"/>
+      <path d="M4 5h1M4 13h1M4 21h1M10 5h13M10 13h13M10 21h13" transform="translate(20 21)" stroke="#73e0ca" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="58" y="42" font-size="19" font-weight="600" fill="#73e0ca">Inspect</text>
+      <text x="20" y="91" font-size="22" font-weight="600" fill="#f3f7ff">Jump to the turn</text>
+      <text x="20" y="131" font-size="17" fill="#c0cee2">Expand replies and tools</text>
+    </g>
+    <g transform="translate(638 18)">
+      <rect width="304" height="174" rx="13" fill="#101c30" stroke="#344260"/>
+      <path d="M2 3h22v16H12l-6 5v-5H2ZM7 9h12M7 14h7" transform="translate(20 21)" stroke="#ceb0ff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="58" y="42" font-size="19" font-weight="600" fill="#ceb0ff">Resume</text>
+      <text x="20" y="91" font-size="22" font-weight="600" fill="#f3f7ff">Back to latest</text>
+      <text x="20" y="131" font-size="17" fill="#c0cee2">Continue the conversation</text>
+    </g>
+  </g>
+</svg>
